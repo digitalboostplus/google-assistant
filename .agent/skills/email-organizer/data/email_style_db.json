@@ -1,0 +1,240 @@
+{
+  "style_profile": {
+    "common_greetings": [
+      "Hey Gordie",
+      "Hey Corey",
+      "Hey Team - Just seeing if there were any questions I could answer related",
+      "Hey everyone... Happy Saturday",
+      "Hey KSOA Team - I was able to get several updates in place. contt"
+    ],
+    "common_signoffs": [
+      "Thanks",
+      "Regards",
+      "Thank you",
+      "Thanks for reaching out",
+      "Best regards"
+    ],
+    "avg_length_words": 106,
+    "tone": "professional-casual",
+    "total_emails_analyzed": 234,
+    "generated_at": "2026-02-12T23:21:37.363658"
+  },
+  "categories": {
+    "general": 81,
+    "follow_up": 59,
+    "client_response": 37,
+    "scheduling": 28,
+    "request": 6,
+    "thank_you": 1
+  },
+  "examples": [
+    {
+      "category": "client_response",
+      "subject": "Re: Membership Funnel Process",
+      "to_domain": "gmail.com",
+      "date": "2026-02-11T17:24:58-06:00",
+      "body": "I've made all of the updates requested. Let me know if you have any\r\nquestions or want to make additional changes.\r\n\r\nKSOA Join Form Updates\r\n<https://link.ksoasports.com/widget/form/qjPjkrBjtQJtbmxJAMUQ>\r\n\r\nOn Wed, Feb 11, 2026 at 1:13 PM Gordie Wetmore III <gwetmore3@gmail.com>\r\nwrote:",
+      "word_count": 39
+    },
+    {
+      "category": "client_response",
+      "subject": "Re: KSOA Needed Website Changes",
+      "to_domain": "gmail.com",
+      "date": "2026-02-05T16:13:26-06:00",
+      "body": "This link should take you to the custom values created for those fields to\r\nupdate moving forward: Softball Custom Values\r\n<https://app.digitalboostplus.io/v2/location/eP5zCrVgGk2rUOJamZQA/settings/custom_values?tab=folders&page=1&parentId=1MinLt2m9rwK7K7rngyn>\r\n\r\nI'm working on a form that will make it easier to make updates to each\r\nsport page. I've updated the page to now have the following. If they need\r\nto be different please let me know or make the changes in the custom values\r\nsection.\r\n[image: image.png]",
+      "word_count": 68
+    },
+    {
+      "category": "client_response",
+      "subject": "Re: updated spreadsheet for Officials",
+      "to_domain": "referee365.com",
+      "date": "2026-02-03T15:26:56-06:00",
+      "body": "I will get this out today.",
+      "word_count": 6
+    },
+    {
+      "category": "client_response",
+      "subject": "Re: Soccer Clinic Page",
+      "to_domain": "gmail.com",
+      "date": "2026-01-20T21:36:48-06:00",
+      "body": "Hey Gordie!\r\n\r\nSorry, I got pulled into another issue this afternoon that took my\r\nafternoon/evening. I've made the updates to the Clinic page and form.\r\nPlease review and let me know if there's anything else. .\r\n\r\nSounds good on hopping on a call to walk through the communication flow and\r\nediting. I'm free anytime Thursday.\r\n\r\nAnd yes, storing the digital handbook on the site for attendees is totally\r\ndoable. We can set that up easily.by saving it to the \"Media Storage\" and\r\nthen puting a link on the website.\r\n\r\nLet me know what time works best for that call.\r\n\r\nOn Tue, Jan 20, 2026 at 9:05 PM Gordie Wetmore III <gwetmore3@gmail.com>\r\nwrote:",
+      "word_count": 112
+    },
+    {
+      "category": "client_response",
+      "subject": "Re: KSOA Soccer Clinic Registration Process",
+      "to_domain": "gmail.com",
+      "date": "2026-01-10T16:22:41-06:00",
+      "body": "Login URL: https://app.digitalboostplus.io/\r\nUsername: gwetmore3@gmail.com\r\nPass: ChangeMe2026$\r\n\r\nLet me know if you have any questions.\r\n\r\nOn Sat, Jan 10, 2026 at 4:15 PM Gordie Wetmore III <gwetmore3@gmail.com>\r\nwrote:",
+      "word_count": 28
+    },
+    {
+      "category": "follow_up",
+      "subject": "Re: digitalboostplus follow-up",
+      "to_domain": "referee365.com",
+      "date": "2026-01-31T06:42:53-06:00",
+      "body": "I did and should have them back to you today.",
+      "word_count": 10
+    },
+    {
+      "category": "follow_up",
+      "subject": "Re: Wix Account",
+      "to_domain": "gmail.com",
+      "date": "2026-01-27T13:29:18-06:00",
+      "body": "You can cancel the hosting and anything related to a website. Your email is\r\npurchased there and the .org DNS is still managed there.",
+      "word_count": 24
+    },
+    {
+      "category": "follow_up",
+      "subject": "Re: KSOA Website",
+      "to_domain": "gmail.com",
+      "date": "2026-01-26T09:44:42-06:00",
+      "body": "Morning! I luckily made it through the weekend lol\r\n\r\nI've made a new version of your document providing some answers but also\r\nasking for some additional information. I've also created a workflow\r\ndocument that outlines and walks through the current workflows. The most\r\nhelpful thing for me is the content you'd want in each of the various\r\ncommunications.\r\n\r\nKSOA Priorities\r\n<https://docs.google.com/document/d/1L2MitN8NxYsBHyXGW2dYFv8LqYGDkDk_aCm_uZhFRy8/edit?usp=sharing>\r\n\r\nKSOA Workflow Descriptions\r\n<https://docs.google.com/document/d/12r1aMAyRBgMp6HbL4uurpXv_vgsBKenqE54PdP0F0pA/edit?usp=sharing>\r\n\r\nFeel free to reach out with any questions or concerns.\r\n\r\nHappy Monday!\r\n\r\nBrian Acquisto\r\nautomations@digitalboostplus.io\r\n\r\nOn Sun, Jan 25, 2026 at 11:44 AM Gordie Wetmore III <gwetmore3@gmail.com>\r\nwrote:",
+      "word_count": 93
+    },
+    {
+      "category": "follow_up",
+      "subject": "Re: Your receipt from Sonauto #2112-6191",
+      "to_domain": "sonauto.ai",
+      "date": "2026-01-25T19:37:32-06:00",
+      "body": "Please cancel my subscription.\r\n\r\nBrian Acquisto\r\nautomations@digitalboostplus.io\r\n\r\nOn Sun, Jan 25, 2026 at 1:28 PM Sonauto <invoice+statements@sonauto.ai>\r\nwrote:",
+      "word_count": 18
+    },
+    {
+      "category": "follow_up",
+      "subject": "Re: Wix Account",
+      "to_domain": "gmail.com",
+      "date": "2026-01-22T07:59:35-06:00",
+      "body": "l'll take a look and follow up\r\n\r\n------------------------------\r\n*From:* Charles Floyd <cadafloyd@gmail.com>\r\n*Sent:* Wednesday, January 21, 2026 1:23:05 PM\r\n*To:* DigitalBoost+ Automations <automations@digitalboostplus.io>\r\n*Subject:* Re: Wix Account\r\n\r\nWhile I now have the password and can dual authenticate, there is no \"email\r\naddress\" that I put in that works. What should I do?\r\n\r\n[image: image.png]\r\n\r\nOn Thu, Jan 15, 2026 at 3:59 PM DigitalBoost+ Automations <\r\nautomations@digitalboostplus.io> wrote:\r\n\r\nThe domain is still registered at Network Solutions, Wix only controls the\r\nDNS. To move away from Wix, we either need the domain transfer code from\r\nNetwork Solutions or permission to update the DNS so we can point the\r\ndomain to the new host.”",
+      "word_count": 111
+    },
+    {
+      "category": "general",
+      "subject": "digitalboostplus follow-up",
+      "to_domain": "referee365.com",
+      "date": "2026-01-28T15:17:34-06:00",
+      "body": "Hey Team - Just seeing if there were any questions I could answer related\r\nto the documents being downloaded.",
+      "word_count": 19
+    },
+    {
+      "category": "general",
+      "subject": "Documents Review in Digitalboosplus",
+      "to_domain": "referee365.com",
+      "date": "2026-01-23T08:40:39-06:00",
+      "body": "Here's a video to walk you through accessing the different documents for a\r\ncontact in the system. Feel free to reach out if you have any questions.\r\n\r\nYou can text me as well if easier.\r\n816-878-8400",
+      "word_count": 36
+    },
+    {
+      "category": "general",
+      "subject": "KSOA digitalboostplus login details",
+      "to_domain": "gmail.com",
+      "date": "2026-01-12T20:34:25-06:00",
+      "body": "Hey KSOA Team - I was able to get several updates in place. contt\r\n\r\n1. The logo has been updated\r\n2. Softball page has been updated\r\n3. forms have been updated to be the system forms and not Google forms.\r\n4. Automations enabled that create and tag form submitters\r\n5. Created users for each of board member. Below are the details.\r\n6. Confirmed the Wix can be cancelled\r\n\r\nURL: app.digitalboostplus.com\r\nUsername: email address\r\nPassword: ChangeMe2026$\r\n\r\nI'm still working on getting both the ksoasports.com and .org domains under\r\none umbrella and away from squarespace and Network Solutions\r\n(current registrars).\r\n\r\nPlease let me know if you have any questions.\r\n\r\nBrian Acquisto\r\nautomations@digitalboostplus.io",
+      "word_count": 110
+    },
+    {
+      "category": "general",
+      "subject": "[Alex Perry] Invoice payment successful",
+      "to_domain": "digitalboostplus.io",
+      "date": "2026-01-06T21:50:53+00:00",
+      "body": "Location Logo\r\n\r\n\r\nPAYMENT RECEIVED\r\n\r\nHi Brian\r\n\r\n \r\n\r\nYou just received a total of $2,230.00 against CARIV LLC - Property Management App issued for Alex Perry\r\n\r\n \r\n\r\nView Invoice [https://email.lc.digitalboostplus.io/c/eJxskc1u2zAQhJ9GvNXgj34PPLiAfSjaorbRxD4JNLmKFqa4CkU5SJ4-sJFDDOi6M9idb8e26LTarTcfT5gfxHH_b0PP_7vdX-a0BFGKioEWVVlVqpSFYjAY9G16H0FH88YgXDFSGCAkPUZys01IgfUairypm4p3vBHQ5LxRZV1wqThY3tRKMdSSy5ILXkpR8EKtZNHVVtmucsrkjciznHu7cviCyfgz0ZRGP08rJOZ1n9I4ZWqdyW0mtx7DZcl4kzK53Z_mH-tzHXbM0x33KIpXwHgY6uOf06_L8Dv1P9kAqSenzYgsUMIOrbmhtBPN0YJ2GMGmR-n-he8TNka6ooOoPRhnKQSwiSKL2syJhrtnynK-BPV152Fd0rfEi3GTtjS0i8VdtfwMAAD__zBZoL4]\r\n\r\n**** This is a system generated email ****",
+      "word_count": 35
+    },
+    {
+      "category": "general",
+      "subject": "Please Review and Approve the Social Media Post",
+      "to_domain": "digitalboostplus.io",
+      "date": "2025-12-27T16:26:01+00:00",
+      "body": "View the social media post and approve or decline it with one click.\r\n\r\nView this email in browser\r\n[https://email.lc.digitalboostplus.io/c/eJx0k81y4joQhZ_G3jmF5B_ZCy0wGZOQMBAgxmRDyVYba5AtR5KB5OlvkUxNZcHdtvqoq7_Tp9oLTv2X8a_PXARrVKyWv9T2tX757XKKAUWIuFy1THRUVndcHIRlslTK2F4O5k6ov697de5Am0b0e_vRA5WqYlao7zp3gSISRXGISYRcaJmQ-xaMYQe4jq_VbMw-Jw99EfjFMlnoVZn_7fr67Kz0sZbq_KN2lUVVkoQcQg-TgHlBGI28hNS1h-uYQYVwWdblT4mx0F91ENfRCDDyIlwmXhBh8EoeMi9JOCR1WGIOoQvdSWjVtdBZ2mvFh-q6jtvQMomAMxJHpV8CBEEJyEeEBSRg4AeQuILiEQ4RxgRFOBqhO878OGF-VTNehX4MTjD6H5aSNtb2xvHHDs4cnEnRHW81Ojj72svrNZwEnB2cFSh8B6HXbVzMd7Nj-2yb1MHZLbSOn1nRXnmwtnf8-3_WjAJCXFntv5mJzoLumKSvODN8mh8L5OD08rhFvJsU7z27XKZ62_qpfJHFMMSXJ78Z1ut8aUy-A3whp_lsUVZk5uB0_dq-b-2znVyW074n2ZCmm93Dmz3EcH6UDs42p9fx6iEs8UgtyS4NN5t8cjzeh-g-WdRnlM9mb1u8Qc-RnY6TIei0WaVjkzg4O0wh4IRNBNJDXC7kphsZdkD5B_5zLJrjljz5H-hPd9hdaXz-fsxn5fO42yTpZWF3dn5Y5_PwQZknMm_eJjaX1ep8OjeB49-7Un2l4xZatwXbKE5ZL9xeq5PgoKkExivVdVBZpV1N2WBV-xUD4wSjW4YbNegK6LeZwpy866mDdu01QPubgy2tVLu_mVhLwe7_heVE8X8BAAD__7LOT0E]\r\n\r\n[https://email.lc.digitalboostplus.io/c/eJx0k093ojwUhz8N7PCQQPizYKF2aGvraNUiduMJyQ1kBEKToLaf_j125rxnFp3tzf3lnjy5DztKngUv0x-fhQy3qNysf6j9q3j56fIMA4pQ7HLVUdlnLZtwWUtL20opY4d2NBOp_pwe1aUHbRo5HO3HAFmrGLVS_a5zFzIUR1FCcBwhFzoq22MHxtAabuOFWkzp5_xhKMOgXKcrvamKP11fl12UPolWXf6q3WIRS1PCgXg4DqkXksj30lgID4uEAkO4qkT1d8RYGG45SETkA0ZehKvUCyMMXsUJ9dKUQypIhTkQF_qz1KrvoLfZoBUf2e05bpPhJGKEVyjCLPF9ElVCpBCTKgmJoEJQV2bYxwRhHKMIRz6acBokKQ2YoJyRIAEn9P_Bss0aawfjBFMH5w7OjVWa1jCplapboIM0E6Y6B-edqU3PtYPzEpF3kHrbJeXysDh1z7aZ3RqAS-rgPEpwINI0ZBEiIQupD0HCQyCToa_dlh1_45G9Bd3TNnvFueH3xalEDp5dH_eI9_PyfaDX673ed8GsfWnLcUyuT0EzbrfF2pjiAPgan5eLVcXihYNn29fufW-f7fy6vh-GOB9ns93h4c3WCVweWwfnu_PrdPNAKuyrdXyYkd2umJ9OdwTdpStxQcVi8bbHO_Qc2ftpOoa9NpvZ1KQOzut7CHlM5xLpMalW7a73Da1R8YF_ncrmtI-fgg_0q68PDs7F58_HYlE9T_tdOruu7MEu622xJA_KPMXL5m1ui5ZtLudLEzrBnduqLxG-o-l2YBvFMzpId9DqLDnorAXKmep7YFZpV2d0tKr72njjhP53f2vUqBlkX8A9ac7ebatBu_bmyvHbwTZjqjt-K6fNwB7_9-Kc4f8CAAD__4RdR6g]\r\n\r\nA clean, vibrant social media post mockup featur",
+      "word_count": 174
+    },
+    {
+      "category": "request",
+      "subject": "Form Workflows",
+      "to_domain": "gmail.com",
+      "date": "2026-01-17T16:56:59-06:00",
+      "body": "Hey everyone... Happy Saturday!\r\n\r\nI am writing to clarify the required processes for when a user completes\r\nthe following forms on the KSOA site:\r\n\r\n  - Getting Started\r\n  - Join Now\r\n  - Renew Now\r\n  - Contact Us\r\n\r\nAdditionally, could you please let me know if there are any other active\r\nforms? For all existing forms, I would appreciate it if you could provide\r\nthe links to the current versions along with the specific process flow that\r\nshould be followed upon each form's completion.\r\n\r\nThank you,\r\n\r\nBrian Acquisto\r\nDigitalBoost+ Automations",
+      "word_count": 88
+    },
+    {
+      "category": "request",
+      "subject": "Squarespace Transfer Code",
+      "to_domain": "ksoasports.org",
+      "date": "2026-01-11T18:07:05-06:00",
+      "body": "Could you forward the Squarespace transfer code?\r\n\r\nBrian Acquisto",
+      "word_count": 9
+    },
+    {
+      "category": "request",
+      "subject": "Nacha File Generator",
+      "to_domain": "referee365.com",
+      "date": "2025-11-01T19:56:18-05:00",
+      "body": "Hey Corey - I've created a nacha file generator. I'm going to send the file\r\nit output over to Communicty America. When you get an opportunity can you\r\ntest it out?\r\n\r\nhttps://nacha-genie.web.app/\r\n\r\nLet me know what you think and if we need to jump on a call.",
+      "word_count": 47
+    },
+    {
+      "category": "request",
+      "subject": "Approval Request: Facebook Post",
+      "to_domain": "digitalboostplus.io",
+      "date": "2025-09-12T23:57:00+00:00",
+      "body": "```json\r\n{\r\n\"primary_post_short\": \"Discover our new summer sandals! 🌞 20% off this weekend only. Shop now: example.com\",\r\n\"primary_post_long\": \"Step into summer with our new sandals! Enjoy 20% off this weekend only. Don't miss out—shop now at\r\nexample.com and find your perfect pair!\",\r\n\"alt_posts\": [\r\n{\r\n\"text\": \"Summer vibes are here! Get 20% off our new sandals this weekend. Shop today: example.com\",\r\n\"tone\": \"enthusiastic\",\r\n\"character_count\": 109\r\n},\r\n{\r\n\"text\": \"Upgrade your summer style with our latest sandals. 20% off this weekend. Visit example.com to shop!\",\r\n\"tone\": \"professional\",\r\n\"character_count\": 121\r\n},\r\n{\r\n\"text\": \"Limited time offer: 20% off new summer sandals! Shop now at example.com.\",\r\n\"tone\": \"urgent\",\r\n\"character_count\": 96\r\n}\r\n],\r\n\"hashtags\": [\"#SummerSandals\", \"#WeekendSale\", \"#ShopNow\", \"#FashionDeals\", \"#SummerStyle\"],\r\n\"ctas\": [\"Shop now → example.com\", \"Discover more → example.com\", \"Find your pair → example.com\"],\r\n\"image_suggestions\": [\"Close-up of colorful summer sandals\", \"Model wearing sandals on a sunny beach\", \"Display of sandals with a\r\n20% off tag\"],\r\n\"image_alt_texts\": [\r\n\"A close-up of colorful summer sandals on display.\",\r\n\"A model wearing sandals on a sunny beach.\",\r\n\"A display of sandals with a 20% off tag.\"\r\n],\r\n\"posting_times\": [\r\n\"Friday 5pm–7pm — start of weekend shopping\",\r\n\"Saturday 10am–12pm — peak shopping hours\",\r\n\"Sunday 3pm–5pm — last chance for weekend deals\"\r\n],\r\n\"target_audience\": \"Fashion-conscious individuals aged 18-35 looking for summer footwear deals. Interested in seasonal fashion\r\ntrends and online shopping.\",\r\n\"compliance\": \"OK\",\r\n\"a_b_test_ideas\": [\r\n\"Test CTA wording: 'Shop now' vs 'Discover more'\",\r\n\"Image vs video showcasing sandals\",\r\n\"Tone variation: enthusiastic vs professional\"\r\n],\r\n\"language\": \"English (en)\",\r\n\"follow_up_questions\": []\r\n}\r\n```\r\n\r\n\r\nIf you no longer wish to receive these emails you may unsubscribe\r\n[https://email.lc.digitalboostplus.io/c/eJx0lElz8joThX-NvHPKGjwtvEgAMxMgYUg2lCzJ",
+      "word_count": 263
+    },
+    {
+      "category": "request",
+      "subject": "Soccer Referee needed in Olathe",
+      "to_domain": "digitalboostplus.io",
+      "date": "2025-09-05T20:49:44+00:00",
+      "body": "Attached is your completed photo ad.",
+      "word_count": 6
+    },
+    {
+      "category": "scheduling",
+      "subject": "AI Call Recap: Corey Starnes",
+      "to_domain": "digitalboostplus.io",
+      "date": "2025-12-08T20:54:01+00:00",
+      "body": "Your AI Employee has handled another call for digitalboost+! Call details below:\r\n\r\nCaller's Name: Corey Starnes\r\n\r\nCaller's Email: corey@referee365.com\r\n\r\nCaller's Number: +19133266114\r\n\r\nNumber Called: +18163704544\r\n\r\nCall Duration: 3 seconds\r\n\r\nAI Agent Name: Nova Demo\r\n\r\n\r\nCall Summary:\r\n\r\nThe call began with the agent's greeting, but there is no further information or user response in the transcript.\r\n\r\n\r\nCall Transcript:\r\n\r\n\r\nAgent: Hey there, you’ve reached digital",
+      "word_count": 63
+    },
+    {
+      "category": "scheduling",
+      "subject": "Gift Card Purchase",
+      "to_domain": "gmail.com",
+      "date": "2025-11-26T14:08:22-06:00",
+      "body": "Attached is the receipt that the purchaser would have received.\r\n\r\nHere's a link to the Gift Cards in the platform.\r\n\r\nhttps://ideas.gohighlevel.com/changelog/gift-cards-gift-card-creation-selling-sending-redemption-now-available",
+      "word_count": 21
+    },
+    {
+      "category": "scheduling",
+      "subject": "AI Call Recap: Guest Visitor 002",
+      "to_domain": "digitalboostplus.io",
+      "date": "2025-11-08T17:03:40+00:00",
+      "body": "Your AI Employee has handled another call for digitalboost+! Call details below:\r\n\r\nCaller's Name: Guest Visitor 002\r\n\r\nCall Duration: 17 seconds\r\n\r\nAI Agent Name: Inbound Sales Agent\r\n\r\n\r\nCall Summary:\r\n\r\nThe call involved the agent introducing themselves and the user discussing a topic related to voice AI for small businesses, but\r\nthe conversation was incomplete.\r\n\r\n\r\nCall Transcript:\r\n\r\n\r\nAgent: Hey, this is Arthor with digitalboost plus. How can we help you today?\r\n\r\nUser: And so Arthur is talking to me about what voice AI for their small So I'll send you this link, and you can read that out. But there's actually a lot of",
+      "word_count": 103
+    },
+    {
+      "category": "scheduling",
+      "subject": "AI Call Recap: Guest Visitor 002",
+      "to_domain": "digitalboostplus.io",
+      "date": "2025-11-08T17:03:17+00:00",
+      "body": "Your AI Employee has handled another call for digitalboost+! Call details below:\r\n\r\nCaller's Name: Guest Visitor 002\r\n\r\nCall Duration: 17 seconds\r\n\r\nAI Agent Name: Inbound Sales Agent\r\n\r\n\r\nCall Summary:\r\n\r\nThe call involved the agent introducing themselves and the user discussing a topic related to voice AI for small businesses, but\r\nthe conversation was incomplete.\r\n\r\n\r\nCall Transcript:\r\n\r\n\r\nAgent: Hey, this is Arthor with digitalboost plus. How can we help you today?\r\n\r\nUser: And so Arthur is talking to me about what voice AI for their small So I'll send you this link, and you can read that out. But there's actually a lot of",
+      "word_count": 103
+    },
+    {
+      "category": "scheduling",
+      "subject": "AI Call Recap: Brian",
+      "to_domain": "digitalboostplus.io",
+      "date": "2025-11-08T03:39:48+00:00",
+      "body": "Your AI Employee has handled another call for digitalboost+! Call details below:\r\n\r\nCaller's Name: Brian\r\n\r\nCall Duration: 21 seconds\r\n\r\nAI Agent Name: Inbound Sales Agent\r\n\r\n\r\nCall Summary:\r\n\r\nThe user inquired about incorporating voice AI, and the agent introduced the Digital Boost Plus Voice AI Web Widget, explaining\r\nits features and benefits.\r\n\r\n\r\nCall Transcript:\r\n\r\n\r\nAgent: Hey, this is Arthor with digitalboost plus. How can we help you today?\r\n\r\nUser: I'm looking to incorporate voice AI.\r\n\r\nAgent: Nice—great topic. Digital Boost Plus can help you attract more customers with our Voice AI Web Widget, basically a smart receptionist for your site that greets visitors, answers questions, collects info, and even books",
+      "word_count": 109
+    },
+    {
+      "category": "thank_you",
+      "subject": "Membership Data Tracking Clarity",
+      "to_domain": "gmail.com",
+      "date": "2025-09-19T13:57:19-05:00",
+      "body": "Hi Amber,\r\n\r\nWe’ve got about 1,000 contacts already loaded into the system thank you for\r\nyour help getting us here!\r\n\r\nThe next step is to make sure our tracking is clear and consistent. For\r\nexample, we could use tags like 25-26duesPaid or 25-26duesLate to track\r\nmembership status year by year. Or is there something already in place that\r\neveryone is more familiar with?\r\n\r\nCould you share how you’d like to see membership statuses tracked? Once we\r\nagree on the tagging structure, I’ll apply it across the database so\r\neverything stays organized.\r\n\r\nAppreciate your input on this before we lock in the format.\r\n\r\nThanks in advance!\r\n\r\nBrian Acquisto\r\nautomations@digitalboostplus.io",
+      "word_count": 108
+    }
+  ]
+}

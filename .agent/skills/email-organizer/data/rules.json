@@ -1,0 +1,174 @@
+[
+  {
+    "label": "Referee365/Documents",
+    "subject_contains": ["[Referee365]"]
+  },
+  {
+    "label": "Referee365/Marketing",
+    "from_contains": ["referee365"],
+    "subject_not": ["[Referee365]"]
+  },
+  {
+    "label": "KSOA/Form Submissions",
+    "subject_contains": [
+      "KSOA Join Form",
+      "KSOA Registration",
+      "KSOA Getting Started",
+      "KSOA Renewal Form"
+    ]
+  },
+  {
+    "label": "KSOA/Client Comms",
+    "from_contains": [
+      "gordie",
+      "wetmore",
+      "patrick",
+      "crider",
+      "chad mcfarland"
+    ]
+  },
+  {
+    "label": "KSOA/Notifications",
+    "from_domain": ["mail.ksoasports.com", "ksoasports.com"],
+    "subject_not": [
+      "KSOA Join Form",
+      "KSOA Registration",
+      "KSOA Getting Started",
+      "KSOA Renewal Form"
+    ]
+  },
+  {
+    "label": "Business/DigitalBoost",
+    "from_contains": ["digitalboost", "dtxent"]
+  },
+  {
+    "label": "Business/HighLevel",
+    "from_contains": ["highlevel", "gohighlevel", "ghl university"],
+    "from_domain": ["gohighlevel.com", "hlpt.app"]
+  },
+  {
+    "label": "Dev/Stripe",
+    "from_domain": ["stripe.com"]
+  },
+  {
+    "label": "Dev/GitHub",
+    "from_domain": ["github.com"]
+  },
+  {
+    "label": "Dev/Google Cloud",
+    "from_contains": [
+      "google cloud",
+      "firebase",
+      "google workspace"
+    ],
+    "from_domain": ["google.com"]
+  },
+  {
+    "label": "Dev/Platform",
+    "from_domain": ["openai.com", "termly.io", "heroku.com", "alpaca.markets"],
+    "from_contains": ["claude team", "supabase", "anthropic"]
+  },
+  {
+    "label": "Learning/AI & Tech",
+    "from_contains": [
+      "vibe marketer",
+      "vibemarke",
+      "jimmy chan",
+      "thetip.ai",
+      "jack roberts",
+      "antigravity",
+      "closebot",
+      "team lindy",
+      "ability.ai",
+      "jonathan mast",
+      "prompt edge"
+    ]
+  },
+  {
+    "label": "Learning/Marketing",
+    "from_contains": [
+      "neil patel",
+      "neilpatel",
+      "aleric heck",
+      "vidiq",
+      "aaron fletcher",
+      "manick bhan",
+      "nick saraev",
+      "rahul alim",
+      "antonio",
+      "tubelab",
+      "ani manian",
+      "eugene kadzin",
+      "adam mcinnes",
+      "charles floyd",
+      "custom creatives",
+      "customcreatives",
+      "uphex"
+    ]
+  },
+  {
+    "label": "Learning/Business",
+    "from_contains": [
+      "jordan lee",
+      "sam carlson",
+      "matt deseno",
+      "pat @ starter",
+      "starter story"
+    ],
+    "from_domain": ["straightlinead.com"]
+  },
+  {
+    "label": "Learning/Courses",
+    "from_contains": ["coursera", "thrivecart"],
+    "from_domain": ["m.learn.coursera.org", "coursera.org"]
+  },
+  {
+    "label": "Tools/Product Updates",
+    "from_contains": [
+      "replit",
+      "heygen",
+      "createstudio",
+      "sportradar",
+      "namecheap",
+      "mobbin",
+      "pixabay",
+      "fidan alizada",
+      "team blink"
+    ]
+  },
+  {
+    "label": "Purchases/Receipts",
+    "subject_contains": [
+      "order confirmation",
+      "receipt",
+      "purchase",
+      "you got",
+      "payment confirmation"
+    ]
+  },
+  {
+    "label": "Accounts/Billing",
+    "subject_contains": [
+      "auto-renewal",
+      "billing",
+      "subscription renew",
+      "payment due",
+      "invoice"
+    ]
+  },
+  {
+    "label": "Travel/Rental Cars",
+    "from_domain": ["e.avis.com", "e.budget.com"],
+    "from_contains": ["avis", "budget"]
+  },
+  {
+    "label": "HR/Benefits",
+    "from_contains": ["nuesynergy"],
+    "subject_contains": ["section 125", "plan document", "benefits"]
+  },
+  {
+    "label": "Real Estate",
+    "from_contains": ["zillow"],
+    "from_domain": ["zillow.com"]
+  }
+]
